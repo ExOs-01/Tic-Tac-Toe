@@ -1,0 +1,18 @@
+AB: 0
+CD: 1
+de: 1
+f: 0
+de: 2
+f: 0
+arya: 1
+abi: 0
+prajwal: 1
+abisank: 0
+#: 0
+*: 1
+ab: 1	cd: 0
+ab: 2	cd: 0
+d: 1	d: 0
+safalta: 1	eee: 0
+a: 0	b: 1
+a: 1	b: 1
